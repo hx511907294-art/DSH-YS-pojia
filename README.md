@@ -12,7 +12,8 @@
 ### Telegram 群 & 项目合集
 
 - 💬 **TG 群聊**（交流用法、反馈 Bug、获取更新）：https://t.me/yspojia ↗
-- 🐙 **全部开源项目**：https://github.com/yushang657?tab=repositories ↗
+- 🐙 **全部开源项目**：https://github.com/yushang657?tab=repositories
+- 🐧 QQ交流群点击链接加入群聊【ai学术交流群】：https://qm.qq.com/q/slm5D7hCDI ↗
 
 ## Project Positioning
 
